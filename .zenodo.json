@@ -1,0 +1,64 @@
+{
+  "title": "Data and code for: Group living predicts lipid reserves in tropical, facultatively eusocial sweat bees",
+  "upload_type": "dataset",
+  "description": "Data tables and R code for the analyses of abdominal lipid reserves in the facultatively eusocial sweat bees Megalopta genalis and M. amoena, collected from nests on Barro Colorado Island, Panamá (2024–2026). The code reproduces every data figure (Figures 2–6), Online Resources 1 and 2, and the model diagnostics reported in the paper. See README.md for contents, a data dictionary, and instructions.",
+  "creators": [
+    {
+      "name": "Knopp, Charlotte R.",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Princeton University",
+      "orcid": "0009-0007-8821-9232"
+    },
+    {
+      "name": "Cabrera, Maya O.",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Princeton University",
+      "orcid": "0009-0007-9398-0763"
+    },
+    {
+      "name": "Lau, Wee-Ern",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Princeton University",
+      "orcid": "0009-0004-9786-0812"
+    },
+    {
+      "name": "Menaker, Sally A.",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Princeton University",
+      "orcid": "0009-0006-6330-8143"
+    },
+    {
+      "name": "Wcislo, William T.",
+      "affiliation": "Smithsonian Tropical Research Institute",
+      "orcid": "0000-0001-7897-4778"
+    },
+    {
+      "name": "Graham, Andrea L.",
+      "affiliation": "Department of Ecology and Evolutionary Biology, Princeton University",
+      "orcid": "0000-0002-6580-2755"
+    },
+    {
+      "name": "Kocher, Sarah D.",
+      "affiliation": "Department of Integrative Biology, University of California, Berkeley; Howard Hughes Medical Institute",
+      "orcid": "0000-0001-5586-0727"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.12.20.773337",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Megalopta",
+    "fat body",
+    "energy storage",
+    "body condition",
+    "division of labor",
+    "socially polymorphic",
+    "Halictidae",
+    "facultative eusociality",
+    "lipid reserves",
+    "Barro Colorado Island"
+  ]
+}
